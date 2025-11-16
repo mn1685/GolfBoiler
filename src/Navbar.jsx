@@ -43,6 +43,7 @@ export default function Navbar() {
     };
 
     const NAV_ITEMS = [
+        { label: 'Golf Analyzer', href: '/golf', requiresAuth: true },
         { label: 'Feedback', href: '/feedback', requiresAuth: false },
         ...(user?.isAdmin ? [{ label: 'Admin', href: '/admin', requiresAuth: true }] : [])
     ];

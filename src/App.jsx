@@ -16,6 +16,7 @@ import { BottomNavigationBar } from './BottomNavigationBar';
 const Admin = lazy(() => import('./Admin'));
 const Feedback = lazy(() => import('./Feedback'));
 const Docs = lazy(() => import('./Docs'));
+const GolfDashboard = lazy(() => import('./GolfDashboard'));
 
 export const API_URL = import.meta.env.DEV ? 'http://localhost:3000' : 'https://boiler.pro';
 export const UserContext = createContext(null);
@@ -82,7 +83,7 @@ function App() {
                                         <Routes>
                                             <Route path="/" element={<Landing />} />
                                             <Route path="/research" element={<Landing />} />
-                                            
+                                            <Route path="/golf" element={<GolfDashboard />} />
                                             <Route path="/privacy" element={<Privacy />} />
                                             <Route path="/terms" element={<Terms />} />
                                             <Route path="/login" element={<Login />} />
